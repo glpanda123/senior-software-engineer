@@ -9,4 +9,5 @@ Misses and lucky guesses only, so the review before each mock stays short. Quest
 | 25/11 | 1.5–1.7 | 4/4 | — |
 | 28/11 | 2.1–2.5 | 8/8 | — |
 | 28/11 | 3.1–3.6 | 8/8 | — |
+| 29/11 | 4.1–4.6 | 8/8 | Batch API is about latency, not capability: pre-merge (someone waits) → synchronous; weekly/nightly → batch (−50%). Failed batch items → find by `custom_id`, fix (e.g. chunk), resubmit only those. |
 | 24/11 | 1.1 | Unsure (B vs C) | The API is stateless: every call must resend the whole conversation, tool results included. Prompt caching only makes resending a long prefix cheaper and faster; it never makes the model "remember" anything that wasn't sent. |
