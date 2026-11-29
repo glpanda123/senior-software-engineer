@@ -31,4 +31,5 @@ Every interview-style question I answer gets added to `docs/interview/qa-review.
 ## Conventions
 
 - Reply to me in Vietnamese; interview answers, docs and code in English.
+- CCAF/CCAR study (from 29/11): theory in Vietnamese with technical terms kept in English; practice and mock questions fully in English, worded as close to the real exam as possible (scenario framing, single- and multiple-response items).
 - Be honest about my level: frontend 7 years, backend ~3 months.
