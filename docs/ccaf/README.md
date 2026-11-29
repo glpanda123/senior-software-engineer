@@ -63,4 +63,4 @@ Mocks are written by Claude against the blueprint weights (not real exam items);
 | D2 2.1–2.5 | 26–28/11 | 8/8 |
 | D3 3.1–3.6 | 28/11 | 8/8 |
 | D4 4.1–4.6 | 29/11 | 8/8 |
-| D5 5.1–5.6 | | |
+| D5 5.1–5.6 | 29/11 | 7/8 |

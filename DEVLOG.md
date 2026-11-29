@@ -261,6 +261,15 @@ Mỗi ngày: làm được gì, chỗ sai / agent làm hỏng và bài học, t�
 - Ý nhớ: mô tả tool là cách model chọn tool; lỗi có phân loại (transient/validation/business/permission) + isRetryable; "0 kết quả" không phải lỗi; tool_choice ép đúng tool chạy trước; `.mcp.json` (team) vs `~/.claude.json` (cá nhân); CLAUDE.md 3 tầng, user-level không lên git; `context: fork`; rule theo glob cho file rải rác; `-p` trong CI; instance độc lập review tốt hơn session tự viết.
 - Tự chấm:
 
+## Ngày 49 — CN 29/11/2026 · Giai đoạn C, CCAF
+
+- Học xong Domain 4 (prompt & structured output) 8/8 và Domain 5 (context & reliability) 7/8. Hết 5 domain: 43/44 câu luyện.
+- Câu sai: khách **đòi gặp người** thì escalate ngay, không điều tra trước; chỉ "ghi nhận + đề nghị giải quyết" khi khách bực mà chưa đòi.
+- Ý nhớ: tiêu chí cụ thể thay cho "be conservative"; few-shot cho ca mơ hồ và định dạng; schema chặn lỗi cú pháp, không chặn lỗi ngữ nghĩa; trường nullable để model khỏi bịa; retry vô ích khi thông tin không có trong input; Batch API theo độ trễ (pre-merge → sync); case facts block; lost in the middle; access failure ≠ empty result; accuracy theo từng loại/trường; giữ cả hai số liệu mâu thuẫn kèm nguồn và ngày.
+- Từ hôm nay: lý thuyết tiếng Việt (giữ term tiếng Anh), câu luyện và đề thử toàn tiếng Anh theo kiểu đề thật.
+- Mai (T2 30/11): đề thử 1, 60 câu / 4 scenario / 120 phút.
+- Tự chấm:
+
 ## Điều chỉnh plan — 17/10
 - DSA tạm hoãn.
 - Nộp CV + chỉnh CV/LinkedIn dời sang tuần 4 (từ 04/11). Scan job vẫn chạy hằng ngày.
