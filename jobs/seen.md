@@ -441,3 +441,15 @@ https://topdev.vn/detail-jobs/senior-fullstack-developer-nodejs-reactjs-car-from
 https://topdev.vn/viec-lam/senior-fullstack-developer-nodejs-react-smartdev-llc-2032184
 https://topdev.vn/viec-lam/full-stack-developer-cong-ty-co-phan-giai-phap-tri-thong-minh-nhan-tao-viet-nam-vais-2050915
 https://careers-page.com/dikshatek-3/job/L95VRY66
+https://arc.dev/remote-jobs/j/dwarves-foundation-only-hiring-in-vietnam-senior-software-engineer-communications-ai-platform-okawhuy8y9
+https://itviec.com/viec-lam-it/senior-front-end-engineer-react-money-forward-vietnam-co-ltd-5705
+https://nodeflair.com/jobs/money-forward-vietnam-hanoi-conac-principal-senior-full-stack-engineer-java-reactjs-ai-tools-ai-workflow-design-549538
+https://itviec.com/viec-lam-it/principal-frontend-engineer-reactjs-ai-money-forward-vietnam-co-ltd-1856
+https://itviec.com/it-jobs/senior-frontend-engineer-react-micro-fe-money-forward-vietnam-co-ltd-0937
+https://topdev.vn/viec-lam/senior-principal-frontend-engineer-reactjs-vuejs-money-forward-vietnam-2091345
+https://apply.workable.com/intellectsoft/jobs/view/7DBE596EB2.md
+https://arc.dev/remote-jobs/j/gcore-senior-full-stack-developer-ai-native-nhhpl34joa
+https://itviec.com/viec-lam-it/senior-fullstack-developer-nodejs-golang-reactjs-cong-ty-tnhh-tu-van-cong-nghe-sang-tao-alpha-bits-2305
+https://topdev.vn/viec-lam/senior-frontend-developer-vuejs-reactjs-angular-cong-ty-tnhh-ahasoft-2090222
+https://jobs.lever.co/gradion/3b31d0a9-568e-42a1-8a2f-60863e3cca75
+https://www.recruit.net/job/fullstack-engineer-python-jobs/3C582FC98FAC0309
