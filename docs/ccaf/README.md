@@ -1,8 +1,8 @@
 # CCAF study (Claude Certified Architect – Foundations, CCAR-F)
 
-> Next: **Professional (CCAR-P) on Thu 31/12/2026**, studied 07/12–30/12 after Foundations. Plan to be written from its official exam guide.
+> Next: **Professional (CCAR-P) on Thu 31/12/2026**, studied 10/12–30/12 after Foundations. Plan to be written from its official exam guide.
 
-Exam: **Sun 06/12/2026** (booked 27/11; moved from 12/12). 60 items (single- and multiple-response), 120 minutes, 4 scenarios drawn from a bank of 6, pass at 720 on a 100–1,000 scale. Source: the official Exam Guide v1.1 (Nov 2026), downloaded from the Partner Academy (not committed; keep the PDF locally).
+Exam: **Wed 09/12/2026 at a Pearson VUE test center** (online bookings for 06/12 and 31/12 were cancelled by Pearson on 30/11; re-booked 01/12). Bring a valid government photo ID whose name matches the registration exactly. 60 items (single- and multiple-response), 120 minutes, 4 scenarios drawn from a bank of 6, pass at 720 on a 100–1,000 scale. Source: the official Exam Guide v1.1 (Nov 2026), downloaded from the Partner Academy (not committed; keep the PDF locally).
 
 ## Domains
 
@@ -33,26 +33,25 @@ The right answer is usually the **proportionate fix for the root cause**:
 - Self-reported confidence from the model is poorly calibrated; don't route on it alone.
 - Watch for "first step" and "most effective": the cheapest change that fixes the actual cause wins.
 
-## Schedule (from 27/11, exam Sun 06/12)
+## Schedule (from 01/12, exam Wed 09/12 at a test center)
 
-Weekday ~2 h, weekend ~4 h. Each session: concepts (from what I know, with TaskFlow examples) → scenario questions → review the misses → log them in `practice-log.md`.
+Weekday ~2 h, weekend ~4 h.
 
 | Day | Session |
 | --- | --- |
-| Tue 24/11 – Wed 25/11 | D1 (1.1–1.7) — done, 12/12 |
-| Thu 26/11 – Fri 27/11 | D2: tools and MCP (2.1–2.5) |
-| Sat 28/11 (4 h) | D2 (rest) + D3: Claude Code configuration (3.1–3.6) — done |
-| Sun 29/11 (4 h) | D4: prompts and structured output (4.1–4.6) + D5: context and reliability (5.1–5.6) |
-| Mon 30/11 | **Mock 1** (60 items, 120 min) |
-| Tue 01/12 | Review mock 1 |
-| Wed 02/12 – Thu 03/12 | Weak task statements from mock 1 |
-| Fri 04/12 | **Mock 2** |
-| Sat 05/12 | Review mock 2, light review, sleep early |
-| **Sun 06/12** | **CCAF exam** |
-| Mon 07/12 – Wed 30/12 | Professional (CCAR-P) study |
-| **Thu 31/12** | **CCAR-P exam** |
+| 24/11 – 29/11 | All five domains studied — 43/44 practice questions |
+| Tue 01/12 | **Mock 1** (60 items, 120 min): https://claude.ai/artifact/KbarAC9Kch9hWkvkPTTMU9 |
+| Wed 02/12 | Review mock 1 |
+| Thu 03/12 – Fri 04/12 | Weak task statements from mock 1 |
+| Sat 05/12 (4 h) | **Mock 2** + review |
+| Sun 06/12 | Weak areas from mock 2 |
+| Mon 07/12 | Light review of the practice log; check test-center route, ID, arrival time |
+| Tue 08/12 | Rest / very light review, sleep early |
+| **Wed 09/12** | **CCAF exam (test center)** |
+| Thu 10/12 – Wed 30/12 | Professional (CCAR-P) study |
+| **Thu 31/12** | **CCAR-P exam (test center)** |
 
-Mocks are written by Claude against the blueprint weights (not real exam items); the official Foundations practice test was retired in June 2026. The guide's hands-on exercises are dropped for time.
+Test-center bookings can be rescheduled or cancelled up to 48 hours before the appointment. Support: certifications-support@anthropic.com.
 
 ## Progress
 

@@ -27,6 +27,7 @@ Every interview-style question I answer gets added to `docs/interview/qa-review.
 - 23/11: Evals finished 23/11. MCP server + skill/hook/subagent are done on 23/11 (a day off, ~4 h) to close stage B; CCAF study starts 24/11.
 - 24/11: Switched to CCAF study now. The unfinished MCP work (list_tasks, create_task, skill/hook/subagent) is paused on taskflow branch `feat/mcp-server`; it may come back as hands-on practice in week 2. CCAF schedule and tracker: `docs/ccaf/README.md`.
 - 27/11: CCAF moved earlier: exam booked for **Sun 06/12** (was 12/12), to sit it while I still have partner-program access. Then Claude Certified Architect – Professional (CCAR-P) on **Thu 31/12**, studied 07/12–30/12. Foundations is the only focus until 06/12. Daily job-application cadence for December is still to be decided. Schedule: `docs/ccaf/README.md`.
+- 01/12: Pearson cancelled both online bookings (registration was blocked for the partner discount). Re-booked at a **test center**: CCAF **Wed 09/12**, CCAR-P **Thu 31/12**. Schedule: `docs/ccaf/README.md`.
 
 ## Conventions
 
