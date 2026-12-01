@@ -53,6 +53,12 @@ Weekday ~2 h, weekend ~4 h.
 
 Test-center bookings can be rescheduled or cancelled up to 48 hours before the appointment. Support: certifications-support@anthropic.com.
 
+## Mock results
+
+| Mock | Date | Score | D1 | D2 | D3 | D4 | D5 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 01/12 | 42/60 (70%) | 10/16 | 6/10 | 10/12 | 9/12 | 7/10 |
+
 ## Progress
 
 | Task statement | Studied | Questions right |
