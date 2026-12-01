@@ -330,3 +330,9 @@ Mỗi lần scan job, thêm job mới vào mục ngày tương ứng. Trạng th
 | --- | --- | --- | --- | --- |
 | Senior/Expert AI Engineer (ML, LLM, Agentic AI, RAG) | 2Click Next | Tin ITviec ghi "Ha Noi - Ho Chi Minh", at office (phần mô tả công ty lại ghi văn phòng Quận 1 HCM, cần xác nhận có chỗ ngồi Hà Nội); viết Python + TypeScript hằng ngày, agent workflow, tool integration, RAG; startup giai đoạn đầu (sự kiện, hội chợ); chưa kiểm tra còn tuyển | [itviec](https://itviec.com/it-jobs/ai-engineer-llm-agentic-ai-2click-next-2141) | saved |
 | Senior AI Engineer (LLM, AI Agent) | Creative Force | Hà Nội (một bản tin ghi remote, 4 ngày × 10 h; bản ITviec ghi at office); agentic architecture, multi-agent, RAG, **AI evaluation**; stack chủ yếu Python/FastAPI/AWS/LangChain, có nhắc Claude Code; nhiều bản tin cũ hoặc đã đóng, chưa kiểm tra còn tuyển | [itviec](https://itviec.com/it-jobs/senior-ai-engineer-llm-ai-agent-creative-force-2550) | saved |
+
+## 2026-12-01
+
+| Vị trí | Công ty | Địa điểm / ghi chú | Nguồn | Status |
+| --- | --- | --- | --- | --- |
+| Senior Software Engineer - Intelligence | OSOME | Fully remote, địa điểm ghi Vietnam (một trang tổng hợp ghi "remote restrictions apply", cần xác nhận); 5+ năm, ưu tiên kinh nghiệm AI/LLM workflow; JavaScript/TypeScript mạnh + Python; công ty kế toán/doanh nghiệp số, remote-first; chưa kiểm tra còn tuyển | [careers.osome.com](https://careers.osome.com/jobs/5951544-senior-software-engineer-intelligence) | saved |
