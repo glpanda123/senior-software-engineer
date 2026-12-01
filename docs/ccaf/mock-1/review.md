@@ -1,5 +1,7 @@
 # Mock 1 review (01/12/2026)
 
+Bilingual review page (EN + VI, every question explained): https://claude.ai/artifact/KZWJ7pwkEwy6Yidqa8NqRE · data: `review-vi.json`
+
 **Score: 42/60 (70%)** · time used 63:46 of 120:00
 
 | Domain | Weight | Right | % |
