@@ -336,3 +336,9 @@ Mỗi lần scan job, thêm job mới vào mục ngày tương ứng. Trạng th
 | Vị trí | Công ty | Địa điểm / ghi chú | Nguồn | Status |
 | --- | --- | --- | --- | --- |
 | Senior Software Engineer - Intelligence | OSOME | Fully remote, địa điểm ghi Vietnam (một trang tổng hợp ghi "remote restrictions apply", cần xác nhận); 5+ năm, ưu tiên kinh nghiệm AI/LLM workflow; JavaScript/TypeScript mạnh + Python; công ty kế toán/doanh nghiệp số, remote-first; chưa kiểm tra còn tuyển | [careers.osome.com](https://careers.osome.com/jobs/5951544-senior-software-engineer-intelligence) | saved |
+
+## 2026-12-02
+
+| Vị trí | Công ty | Địa điểm / ghi chú | Nguồn | Status |
+| --- | --- | --- | --- | --- |
+| Staff Software Engineer (AI-Native) | Gradion | Hybrid, có Hà Nội (cùng HCM, Đà Nẵng, Bangkok); cấp Staff, cao hơn Senior; AI-native; tin tương tự trên JobOKO hết hạn 28/11 nhưng trang Lever có thể vẫn mở, chưa kiểm tra | [lever](https://jobs.lever.co/gradion/ba203721-e15f-4e52-9305-e3a78611c26b) | saved |
