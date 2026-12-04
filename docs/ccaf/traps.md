@@ -1,0 +1,14 @@
+# CCAF trap sheet (from mock 1 misses)
+
+| Bẫy (đáp án nghe hợp lý) | Thực tế | Cách làm đúng |
+| --- | --- | --- |
+| Subagent "thừa hưởng" lịch sử của coordinator | Subagent có context riêng, chỉ biết những gì nằm trong prompt của nó | Coordinator truyền **đầy đủ** kết quả, yêu cầu của user và định dạng mong muốn vào prompt của subagent, dưới dạng **structured record** (claim, source, date) |
+| Synthesis tự bù chỗ thiếu bằng kiến thức chung | Subagent làm đủ phần được giao thì lỗi nằm ở chỗ **giao việc quá hẹp** | Sửa cách coordinator **chia chủ đề** thành các mảng khác nhau; có lỗ hổng thì coordinator **giao lại** truy vấn bổ sung rồi chạy lại synthesis |
+| Tool bị chọn nhầm thì thêm router hoặc classifier | Model chọn tool chủ yếu dựa vào **mô tả tool**; router là làm quá tay | **Đổi tên và viết lại mô tả**: tool trả về gì, nhận input gì, khi nào dùng nó thay vì tool kia; tool chung chung thì tách thành các tool có mục đích riêng |
+| Mô tả tool đã tốt mà model vẫn gọi nhầm | Có câu luật **kích hoạt theo từ khoá** trong system prompt đang ghi đè lên mô tả tool | **Sửa hoặc xoá câu luật đó trong system prompt**, không sửa tool |
+| Agent dùng tool chung chung sai mục đích | Tool quá rộng so với vai trò (`fetch_url`, hoặc quá nhiều tool) | Chỉ giữ những tool đúng vai trò; thay tool chung chung bằng **tool có ràng buộc** (`load_document` chỉ nhận URL hợp lệ); nhu cầu hay gặp thì cấp **tool hẹp** (`verify_fact`) |
+| Bỏ qua lỗi rồi vẫn báo success, hoặc dừng cả workflow | Cả hai đều là anti-pattern: một cái giấu lỗi, một cái bỏ phí phần đã làm được | Subagent **tự retry lỗi tạm thời**; lỗi không tự xử được thì báo lên với **failure type, truy vấn đã thử, kết quả từng phần**; tách **lỗi truy cập** khỏi **kết quả rỗng hợp lệ**; báo cáo ghi rõ **phần nào còn thiếu** |
+| Khách **đòi gặp người** mà agent cố giải quyết trước | Guide: tôn trọng yêu cầu rõ ràng **ngay**, không điều tra trước | **Escalate ngay** kèm handoff summary (mã khách, vấn đề, nguyên nhân, việc đã làm, đề xuất). Khách **chỉ bực** mà chưa đòi người thì ghi nhận cảm xúc và đề nghị xử lý trước |
+| Prompt coordinator ghi sẵn từng bước | Quy trình cứng làm subagent không xoay xở được khi chủ đề không khớp | Đưa **mục tiêu + tiêu chí chất lượng** (độ bao phủ, đa dạng nguồn, yêu cầu trích dẫn), để subagent tự điều chỉnh |
+| Lý do kỹ thuật tự bịa ("SDK không cho…", "Batch đắt hơn khi có tool…", "Claude ưu tiên tool đứng đầu…") | Đáp án nhiễu hay bịa ra giới hạn không có thật | **Loại ngay** những đáp án dựa trên giới hạn không có trong guide; chọn đáp án dựa trên nguyên tắc thiết kế |
+| Retry khi thông tin không có trong input | Retry chỉ sửa được lỗi **định dạng hoặc cấu trúc** | Thông tin thiếu thì **đưa thêm tài liệu nguồn**, hoặc cho trường đó **null** rồi chuyển cho người xem; lỗi định dạng thì retry kèm **tài liệu gốc + kết quả sai + lỗi cụ thể** |
