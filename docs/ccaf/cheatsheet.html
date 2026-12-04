@@ -1,0 +1,253 @@
+<title>CCAF Cheat Sheet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study, dense reference for the last week before the exam
+   IDEA a newspaper reference page: signal in the question on the left, the answer to pick, the trap to skip
+   PICTURE exam blueprint drawn as weighted bars per domain, with the Mock 1 score beside each
+   COLOUR white, ink #121212, red #e3120b for weak spots, slate #2e6f8e for answers, pale #e3ecf0 panels
+   TYPE Source Serif 4 600 headings + Inter text
+   LAYOUT title and blueprint across the top, method + weak spots in two columns, then one ruled table per domain */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e9eef1);--mute:light-dark(#5a6168,#9fb0ba);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7cc0de);--panel:light-dark(#e3ecf0,#18262e);--rule:light-dark(#d3dbe0,#2a3a44);--redbg:light-dark(#fdecea,#3a1a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,48px)}
+h2{font-size:clamp(24px,3vw,30px)}
+h3{font-size:19px;margin-bottom:10px}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:4px 10px;margin-bottom:14px}
+.lede{color:var(--mute);margin:10px 0 0;max-width:62ch}
+.top{display:grid;gap:clamp(20px,4vw,48px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:end}}
+.bp{border-top:2px solid var(--ink);padding-top:12px}
+.bp-head{display:grid;grid-template-columns:minmax(0,1fr) 4.5em 5.5em;gap:10px;font-size:13px;color:var(--mute);padding-bottom:6px}
+.bp-row{display:grid;grid-template-columns:minmax(0,1fr) 4.5em 5.5em;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--rule);text-decoration:none;color:inherit}
+.bp-row:hover .bp-name{color:var(--slate)}
+.bp-name{font-weight:600;font-size:15px}
+.bp-name span{font-weight:400;color:var(--mute)}
+.bar{height:12px;background:var(--panel);margin-top:5px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--slate)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;font-size:15px}
+.num.low{color:var(--red);font-weight:600}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+.two{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.panel{background:var(--panel);padding:20px 22px}
+.panel ol,.panel ul{margin:0;padding-left:1.2em}
+.panel li{margin:0 0 8px}
+.panel.weak{background:var(--redbg)}
+.panel.weak h3{color:var(--red)}
+b{font-weight:600}
+code{font:13.5px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--panel);padding:1px 4px;overflow-wrap:anywhere}
+.panel code{background:var(--bg)}
+.tools{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.tools .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:10px}
+.chip{border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 14px Inter,sans-serif;padding:8px 12px;min-height:40px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.chip:hover,.chip:focus-visible{border-color:var(--slate);outline:none}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+#q{flex:1 1 200px;font:16px Inter,sans-serif;padding:8px 12px;min-height:40px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+#q:focus{outline:2px solid var(--slate);outline-offset:-1px}
+.dom{scroll-margin-top:72px}
+.dom-head{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;border-top:2px solid var(--ink);padding-top:12px;margin-bottom:6px}
+.dom-head p{margin:0;color:var(--mute);font-size:15px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;font-size:13px;color:var(--mute);padding:8px 10px;border-bottom:1px solid var(--ink)}
+td{vertical-align:top;padding:10px;border-bottom:1px solid var(--rule)}
+td:first-child{width:34%}
+td:nth-child(2){width:38%}
+td:nth-child(2) b{color:var(--slate)}
+td:nth-child(3){color:var(--mute)}
+tr.w td:first-child{box-shadow:inset 3px 0 0 var(--red)}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--red);border:1px solid var(--red);padding:0 6px;margin-left:6px;white-space:nowrap;vertical-align:1px}
+.task{font-size:12px;color:var(--mute);white-space:nowrap}
+.empty{padding:24px 0;color:var(--mute)}
+.nums{display:grid;gap:0 24px;grid-template-columns:repeat(auto-fit,minmax(15em,1fr))}
+.nums div{padding:10px 0;border-top:1px solid var(--rule)}
+.nums strong{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:24px;font-weight:600;line-height:1.2}
+.nums span{font-size:14px;color:var(--mute)}
+footer{font-size:13px;color:var(--mute)}
+@media(max-width:600px){table{font-size:14px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:block;border:0;width:auto!important;padding:3px 4px 3px 10px}.stack td::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute);font-weight:600}.stack tr.w{box-shadow:inset 3px 0 0 var(--red)}.stack tr.w td:first-child{box-shadow:none}}
+</style>
+
+<header class="band">
+  <div class="wrap top">
+    <div>
+      <span class="tab">Thi thứ Tư 09/12, tại test center</span>
+      <h1>CCAF Cheat Sheet</h1>
+      <p class="lede">Đọc tín hiệu trong đề, chọn đáp án theo nguyên tắc của exam guide, bỏ qua cái bẫy nghe hợp lý. 60 câu, 120 phút, 4 trên 6 scenario, đạt từ 720/1000.</p>
+    </div>
+    <div class="bp" aria-label="Exam blueprint">
+      <div class="bp-head"><span>Domain và tỉ trọng</span><span class="num">≈ số câu</span><span class="num">Đề thử 1</span></div>
+      <div id="bp"></div>
+      <p class="note">D1 và D2 mất nhiều điểm nhất ở đề thử 1 (10 trên 18 câu sai). Bài luyện 04/12 tập trung D1/D2 đạt 12/15.</p>
+    </div>
+  </div>
+</header>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div class="panel">
+      <h3>Trước khi chọn, tự hỏi 5 câu</h3>
+      <ol>
+        <li><b>Câu hỏi hỏi ngược không?</b> Gạch chân NOT, poor fit, least, FIRST, MOST effective.</li>
+        <li><b>Rule này có được phép sai không?</b> Phải đúng 100% (verify trước refund, giới hạn tiền) thì dùng <b>hook hoặc code</b>, không dùng prompt.</li>
+        <li><b>Gốc lỗi nằm ở đâu?</b> Đề hay cho sẵn manh mối như "tools are well described" hay "each subagent did its job well". Sửa đúng chỗ gốc đó.</li>
+        <li><b>Có ai đang chờ kết quả không?</b> Có thì API thường. Không ai chờ thì Batch.</li>
+        <li><b>Đáp án có viện ra giới hạn kỹ thuật lạ không?</b> "SDK không cho", "Claude ưu tiên tool đầu tiên"… thì loại. Cũng nghi ngờ đáp án làm quá tay: router, classifier, train model, thêm agent.</li>
+      </ol>
+    </div>
+    <div class="panel weak">
+      <h3>Chỗ bạn hay sai</h3>
+      <ul>
+        <li><b>Khách đòi gặp người</b> thì escalate <b>ngay</b>, không điều tra trước. Sai 2 lần.</li>
+        <li><b>Tool mô tả tốt mà vẫn gọi nhầm</b> thì sửa câu luật theo từ khoá trong <b>system prompt</b>. Sai 2 lần.</li>
+        <li><b>Grep</b> tìm nội dung, <b>Glob</b> tìm tên file. Sau đó Read từng bước.</li>
+        <li><b>Batch không hợp</b> với việc có người chờ và với tool call giữa chừng. JSON schema và <code>custom_id</code> vẫn dùng tốt.</li>
+        <li>Đề thử 1 chỉ dùng 64/120 phút. Mỗi câu có 2 phút, <b>đọc chậm lại</b>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<nav class="tools" aria-label="Filter">
+  <div class="wrap">
+    <input id="q" type="search" placeholder="Tìm: batch, hook, escalate, Glob…" aria-label="Search the cheat sheet">
+    <button class="chip" id="weakOnly" aria-pressed="false" type="button">Chỉ chỗ hay sai</button>
+    <span id="jump" style="display:contents"></span>
+  </div>
+</nav>
+
+<main class="band">
+  <div class="wrap" id="doms"></div>
+  <p class="wrap empty" id="none" hidden>Không có dòng nào khớp.</p>
+</main>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="dom-head"><h2>Con số cần nhớ</h2></div>
+    <div class="nums" id="nums"></div>
+  </div>
+</section>
+
+<footer class="band" style="padding-top:0">
+  <div class="wrap">Viết theo exam guide CCAR-F v1.1. Gặp đề luyện ngoài nói khác guide thì theo guide.</div>
+</footer>
+
+<script>
+{
+const BP=[
+  {id:'d1',name:'D1 Agentic Architecture',w:27,m:'10/16',low:true},
+  {id:'d2',name:'D2 Tool Design & MCP',w:18,m:'6/10',low:true},
+  {id:'d3',name:'D3 Claude Code Config',w:20,m:'10/12'},
+  {id:'d4',name:'D4 Prompt & Structured Output',w:20,m:'9/12'},
+  {id:'d5',name:'D5 Context & Reliability',w:15,m:'7/10'}
+];
+const D={
+d1:{t:'D1 Agentic Architecture & Orchestration',s:'Scenario hay gặp: Multi-Agent Research, Customer Support Agent.',r:[
+ ['Khi nào vòng lặp agent dừng?','<b>stop_reason</b>: <code>"tool_use"</code> thì chạy tool, nối kết quả vào history rồi gọi tiếp; <code>"end_turn"</code> thì dừng.','Đọc chữ "done" trong text, lấy giới hạn số vòng làm cơ chế dừng chính, thấy có text là coi như xong.','1.1'],
+ ['Subagent thiếu thông tin, làm lại việc đã có','Coordinator <b>đưa đầy đủ kết quả trước đó vào prompt</b> của subagent, dạng structured (claim, source, date).','Nghĩ subagent tự thừa hưởng history hoặc có memory chung.','1.3',1],
+ ['Coordinator không gọi được subagent','<code>allowedTools</code> phải có <b>"Task"</b>.','Sửa system prompt của subagent.','1.3'],
+ ['Muốn các subagent chạy song song','Nhiều <b>Task call trong cùng một response</b>.','Mỗi turn một Task call.','1.3'],
+ ['Báo cáo thiếu cả mảng lớn dù từng subagent làm tốt','Lỗi ở <b>coordinator chia việc quá hẹp</b>. Sửa cách chia; thấy lỗ hổng thì giao lại truy vấn bổ sung rồi chạy lại synthesis.','Sửa synthesis hoặc search agent, cho synthesis tự bù bằng kiến thức chung.','1.2',1],
+ ['Viết prompt cho coordinator','<b>Mục tiêu + tiêu chí chất lượng</b> (độ bao phủ, đa dạng nguồn, trích dẫn).','Liệt kê quy trình từng bước.','1.3'],
+ ['Subagent cần trao đổi với nhau','Đi <b>qua coordinator</b> (hub-and-spoke): dễ quan sát, xử lý lỗi thống nhất.','Cho subagent gọi thẳng nhau.','1.2'],
+ ['Câu hỏi đơn giản mà vẫn chạy cả pipeline','Coordinator <b>chọn subagent theo độ phức tạp</b> của câu hỏi.','Luôn chạy đủ mọi subagent.','1.2'],
+ ['Rule bắt buộc: verify khách trước refund, chặn refund trên $500','<b>Hook hoặc prerequisite gate</b> chặn tool call (deterministic); vượt ngưỡng thì chuyển sang escalation.','Thêm câu vào system prompt, thêm few-shot: vẫn có tỉ lệ sai khác 0.','1.4 1.5',1],
+ ['Nhiều MCP tool trả ngày giờ, status theo format khác nhau','<b>PostToolUse hook</b> chuẩn hoá trước khi model đọc.','Dặn model tự quy đổi trong prompt.','1.5'],
+ ['Escalate giữa chừng cho người','<b>Handoff summary có cấu trúc</b>: customer ID, root cause, số tiền, việc đã làm, đề xuất. Người nhận không đọc được transcript.','Chuyển nguyên transcript, hoặc chỉ ghi "khách cần hỗ trợ".','1.4'],
+ ['Khách hỏi nhiều việc trong một tin','Tách thành từng mục, điều tra song song với context chung, rồi trả lời gộp.','Xử lý lần lượt từng việc qua nhiều lượt.','1.4'],
+ ['Chọn cách chia việc','Việc lặp lại, đoán trước được: <b>prompt chaining</b>. Điều tra mở: <b>dynamic decomposition</b>, lập kế hoạch theo cái tìm được. Review nhiều file: <b>từng file + một lượt tích hợp cross-file</b>.','Một prompt khổng lồ review hết mọi file.','1.6'],
+ ['Quay lại phiên điều tra cũ','Context còn đúng: <code>--resume &lt;name&gt;</code> và <b>báo file nào đã đổi</b>. Tool result đã cũ: <b>phiên mới + structured summary</b>. So sánh hai hướng: <code>fork_session</code>.','Resume phiên có kết quả cũ mà không nói gì; bắt khám phá lại từ đầu.','1.7']
+]},
+d2:{t:'D2 Tool Design & MCP Integration',s:'Mô tả tool là cơ chế chính để model chọn tool.',r:[
+ ['Model chọn nhầm giữa hai tool na ná nhau','<b>Đổi tên + viết lại description</b>: nhận gì, trả gì, khi nào dùng, khác tool kia ở đâu. Tool quá chung thì tách nhỏ.','Thêm router/classifier, gộp tool, thêm few-shot trước khi sửa description.','2.1'],
+ ['"Tools are well described" mà vẫn gọi nhầm','Tìm câu luật <b>theo từ khoá trong system prompt</b> ("if user mentions X, call Y") rồi sửa hoặc xoá.','Sửa tiếp description của tool.','2.1',1],
+ ['Tool lỗi mà agent không biết xử lý','<code>isError</code> + <b>errorCategory</b> (transient, validation, business, permission) + <b>isRetryable</b> + mô tả dễ hiểu.','Trả "Operation failed" chung chung.','2.2'],
+ ['Vi phạm business rule','<code>retriable: false</code> + giải thích để agent nói lại với khách.','Cho agent retry.','2.2'],
+ ['Timeout hay không có kết quả?','Tách <b>access failure</b> (cần quyết định retry) khỏi <b>valid empty result</b> (tìm xong, không có).','Trả mảng rỗng khi bị timeout.','2.2'],
+ ['Agent có 18 tool, chọn sai nhiều','Chỉ giữ <b>4–5 tool đúng vai trò</b>. Nhu cầu chéo hay gặp thì cấp tool hẹp (<code>verify_fact</code>). Thay <code>fetch_url</code> bằng <code>load_document</code> có kiểm tra.','Viết system prompt dài hơn để giải thích cả 18 tool.','2.3'],
+ ['tool_choice','<code>auto</code>: có thể trả text. <code>any</code>: bắt buộc gọi một tool, model tự chọn (chưa biết loại tài liệu). <code>{"type":"tool","name":…}</code>: bắt buộc tool đó, <b>chỉ ở lượt đầu</b>, các bước sau làm ở lượt tiếp.','Force tool cho mọi lượt.','2.3 4.3'],
+ ['MCP server dùng chung cả team','<code>.mcp.json</code> ở project + <code>${TOKEN}</code> cho credential. Cá nhân, thử nghiệm: <code>~/.claude.json</code>.','Commit token, mỗi người tự cấu hình.','2.4'],
+ ['Agent cứ dùng Grep thay vì MCP tool xịn hơn','<b>Viết description MCP tool chi tiết hơn</b>: làm được gì, trả gì.','Tắt Grep.','2.4'],
+ ['Tích hợp Jira, GitHub','Dùng <b>community MCP server</b> có sẵn. Custom chỉ cho workflow riêng của team.','Tự viết server mới.','2.4'],
+ ['Agent gọi tool dò dẫm để biết có dữ liệu gì','Đưa catalog ra thành <b>MCP resources</b>.','Thêm tool list_everything.','2.4'],
+ ['Tìm nơi xuất hiện một dòng lỗi, tên hàm, import','<b>Grep</b> (nội dung). <b>Glob</b> chỉ tìm theo tên hoặc đường dẫn file (<code>**/*.test.tsx</code>).','Glob theo tên rồi Read hết.','2.5',1],
+ ['Hiểu một codebase lạ','Grep tìm điểm vào, <b>Read từng bước</b> theo import. Có wrapper module thì liệt kê tên export rồi grep từng tên.','Đọc toàn bộ file một lượt.','2.5'],
+ ['Edit báo lỗi vì đoạn text không duy nhất','<b>Read + Write</b> cả file.','Retry Edit nhiều lần.','2.5']
+]},
+d3:{t:'D3 Claude Code Configuration & Workflows',s:'Scenario hay gặp: Code Generation, Developer Productivity, CI/CD.',r:[
+ ['Người mới vào team không nhận được hướng dẫn','Hướng dẫn đang nằm ở <code>~/.claude/CLAUDE.md</code> (chỉ của một người). Chuyển lên <b>CLAUDE.md của project</b>.','Bảo người mới tự copy.','3.1'],
+ ['Hành vi khác nhau giữa các phiên','Chạy <code>/memory</code> xem file nào đang được load.','Xoá cache, cài lại.','3.1'],
+ ['CLAUDE.md quá dài','Tách vào <code>.claude/rules/</code> (testing.md, api-conventions.md…) hoặc dùng <code>@import</code> cho từng package.','Rút gọn bằng cách bỏ bớt quy ước.','3.1'],
+ ['Quy ước cho file nằm rải rác (test, terraform)','<code>.claude/rules/</code> có frontmatter <b><code>paths: ["**/*.test.tsx"]</code></b>; chỉ load khi sửa file khớp.','CLAUDE.md trong từng thư mục.','3.3'],
+ ['Lệnh dùng chung cả team','<code>.claude/commands/</code> (commit vào repo). Cá nhân: <code>~/.claude/commands/</code>.','Gửi lệnh qua chat cho nhau.','3.2'],
+ ['Frontmatter của skill','<b>context: fork</b>: output dài, không làm bẩn phiên chính. <b>allowed-tools</b>: giới hạn tool. <b>argument-hint</b>: nhắc tham số. Biến thể riêng: <code>~/.claude/skills/</code> với tên khác.','Sửa skill chung của team cho hợp ý mình.','3.2'],
+ ['Skill hay CLAUDE.md?','Skill: gọi khi cần, cho workflow cụ thể. CLAUDE.md: luôn load, cho chuẩn chung.','Nhét mọi workflow vào CLAUDE.md.','3.2'],
+ ['Plan mode hay làm luôn?','<b>Plan mode</b>: nhiều file, quyết định kiến trúc, nhiều cách làm (migration 45+ file). <b>Làm luôn</b>: một file, phạm vi rõ, có stack trace. Có thể plan trước rồi làm luôn.','Plan mode cho mọi việc, hoặc làm luôn một migration lớn.','3.4'],
+ ['Khám phá dài làm đầy context','<b>Explore subagent</b> chạy phần dò, trả về tóm tắt.','Đọc hết trong phiên chính.','3.4'],
+ ['Mô tả bằng lời mà kết quả mỗi lần một kiểu','Đưa <b>2–3 ví dụ input/output</b> cụ thể. Viết test trước rồi gửi test fail. Mảng lạ: <b>interview pattern</b> (để Claude hỏi trước).','Viết mô tả dài hơn.','3.5'],
+ ['Nhiều vấn đề cần sửa','<b>Liên quan nhau</b>: gộp một message chi tiết. <b>Độc lập</b>: sửa lần lượt.','Luôn sửa từng cái một.','3.5'],
+ ['Chạy Claude Code trong CI','<code>-p</code> (không treo chờ input), <code>--output-format json --json-schema</code>, ngữ cảnh dự án đặt trong CLAUDE.md.','Biến môi trường kiểu CLAUDE_HEADLESS, cờ <code>--batch</code> (không tồn tại).','3.6'],
+ ['Review lại sau commit mới bị trùng comment','Đưa <b>findings cũ</b> vào context, chỉ báo cái mới hoặc chưa sửa. Sinh test: đưa test hiện có vào.','Xoá comment cũ rồi review lại từ đầu.','3.6']
+]},
+d4:{t:'D4 Prompt Engineering & Structured Output',s:'Scenario hay gặp: Structured Data Extraction, CI/CD review.',r:[
+ ['Review báo quá nhiều false positive','<b>Tiêu chí cụ thể</b>: báo gì (bug, security), bỏ gì (style). Tạm tắt nhóm có tỉ lệ sai cao để lấy lại niềm tin.','"Be conservative", "only high-confidence findings".','4.1'],
+ ['Định dạng output không đều, ca mơ hồ xử lý lung tung','<b>2–4 few-shot</b>, có giải thích vì sao chọn cách này.','Thêm chỉ dẫn bằng lời dài hơn.','4.2'],
+ ['Extraction trả null với tài liệu format lạ','<b>Few-shot</b> cho nhiều cấu trúc tài liệu khác nhau.','Đặt field thành required.','4.2'],
+ ['Cần JSON đúng schema 100%','<b>tool_use + JSON schema</b>. Hết lỗi cú pháp, nhưng <b>không chặn lỗi ngữ nghĩa</b> (tổng không khớp, sai field).','Dặn "chỉ trả JSON" trong prompt.','4.3'],
+ ['Nguồn có thể không có thông tin','Field <b>nullable/optional</b>.','Required, vì model sẽ bịa cho đủ.','4.3'],
+ ['Danh mục cần mở rộng, ca mơ hồ','enum + <b>"other" + detail</b>; thêm <b>"unclear"</b>.','Enum cố định.','4.3'],
+ ['Retry khi extraction sai','Gửi kèm <b>tài liệu gốc + kết quả sai + lỗi cụ thể</b>. Thông tin không có trong tài liệu thì retry vô ích: đưa thêm nguồn hoặc để null.','Retry nhiều lần cùng prompt.','4.4',1],
+ ['Tự phát hiện số liệu sai','Trích cả <code>calculated_total</code> và <code>stated_total</code>, thêm <code>conflict_detected</code>. Dev hay bỏ qua finding: thêm <code>detected_pattern</code>.','Tin con số trong tài liệu.','4.4'],
+ ['Batch có hợp không?','<b>Hợp</b>: overnight, weekly, nightly. <b>Không hợp</b>: có người chờ (pre-merge), tool call giữa chừng. <code>custom_id</code> ghép kết quả; lỗi thì gửi lại đúng phần lỗi (chia nhỏ nếu quá dài). Thử prompt trên mẫu trước.','Chọn JSON schema hay custom_id làm "điểm yếu" của Batch; "batch thường xong nhanh".','4.5',1],
+ ['Tính tần suất gửi batch','Khoảng gửi + 24h ≤ SLA, chừa biên. Ví dụ SLA 30h: gửi mỗi 4h.','Gửi một lần mỗi ngày.','4.5'],
+ ['Code tự viết tự review không bắt được lỗi','<b>Instance độc lập</b>, không có reasoning của lúc viết.','Bảo cùng phiên "review kỹ", bật extended thinking.','4.6']
+]},
+d5:{t:'D5 Context Management & Reliability',s:'Scenario hay gặp: Customer Support, Multi-Agent Research, Extraction.',r:[
+ ['Tóm tắt dần làm mất số tiền, ngày, mã đơn','Giữ <b>case facts block</b> riêng, gửi kèm mọi prompt, nằm ngoài phần tóm tắt.','Tóm tắt kỹ hơn, tăng context window.','5.1'],
+ ['Tool trả 40+ field, chỉ cần 5','<b>Cắt bớt</b> tool output trước khi đưa vào context.','Để model tự bỏ qua.','5.1'],
+ ['Kết quả ở giữa input dài bị bỏ sót','Đặt <b>tóm tắt ở đầu</b>, chia section có tiêu đề rõ (lost in the middle).','Lặp lại cả input hai lần.','5.1'],
+ ['Khách <b>đòi gặp người</b>','<b>Escalate ngay</b>, không điều tra trước.','Cố giải quyết trước, hỏi lại yêu cầu.','5.2',1],
+ ['Khách chỉ bực, chưa đòi người','Ghi nhận cảm xúc, đề nghị xử lý. Khách nhắc lại thì escalate.','Escalate theo sentiment.','5.2'],
+ ['Policy không nói tới trường hợp này','<b>Escalate</b> (ví dụ khớp giá đối thủ khi policy chỉ nói giá của mình).','Agent tự quyết.','5.2'],
+ ['Tìm khách ra nhiều kết quả','<b>Hỏi thêm định danh</b>.','Chọn theo heuristic (mới nhất, khớp tên).','5.2'],
+ ['Quyết định có escalate không','Tiêu chí rõ + few-shot trong system prompt.','Confidence model tự báo, sentiment score.','5.2'],
+ ['Subagent gặp lỗi','Tự retry lỗi tạm thời. Không tự xử được thì báo lên: <b>failure type, truy vấn đã thử, kết quả từng phần, hướng khác</b>. Synthesis ghi rõ phần nào thiếu nguồn.','Nuốt lỗi trả rỗng như success; dừng cả workflow vì một lỗi.','5.3'],
+ ['Phiên dài, model bắt đầu nói "typical patterns"','<b>Scratchpad file</b> ghi kết quả, subagent cho phần dò, tóm tắt giữa các phase, <code>/compact</code>. Crash: mỗi agent xuất state, coordinator đọc <b>manifest</b> khi resume.','Tiếp tục hỏi trong phiên cũ.','5.4'],
+ ['Accuracy tổng 97%, muốn bớt người review','Xem accuracy <b>theo loại tài liệu và field</b>. <b>Stratified random sampling</b> cả nhóm confidence cao. Calibrate ngưỡng confidence trên labeled set.','Tin con số tổng, chỉ soi nhóm confidence thấp.','5.5'],
+ ['Gửi gì sang người review khi ít người','Confidence thấp, nguồn mơ hồ hoặc mâu thuẫn.','Gửi ngẫu nhiên, gửi hết.','5.5'],
+ ['Tổng hợp nhiều nguồn','Giữ <b>claim-source mapping</b> qua mọi bước. Số liệu mâu thuẫn: <b>giữ cả hai, ghi nguồn</b>. Bắt buộc có <b>ngày</b> để khỏi nhầm khác thời điểm là mâu thuẫn. Tài chính dạng bảng, tin tức dạng văn.','Chọn một số, lấy trung bình, đổi hết sang một format.','5.6']
+]}
+};
+const NUMS=[
+ ['50% · ≤ 24h','Batch: rẻ một nửa, xong trong 24 giờ, không cam kết thời gian'],
+ ['4–5 tool','Mỗi agent; 18 tool là quá nhiều'],
+ ['2–4 few-shot','Cho ca mơ hồ, có lý do chọn'],
+ ['2–3 ví dụ','Input/output khi mô tả bằng lời bị hiểu sai'],
+ ['2 phút / câu','120 phút cho 60 câu, đừng nộp sớm'],
+ ['720 / 1000','Điểm đạt; trượt thì chờ 14 ngày thi lại'],
+ ['≥ 48h','Đổi hoặc huỷ lịch ở test center'],
+ ['Tên khớp 100%','Giấy tờ tuỳ thân phải đúng tên đã đăng ký']
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('bp').innerHTML=BP.map(d=>`<a class="bp-row" href="#${d.id}"><div><div class="bp-name">${d.name.slice(0,2)} <span>${d.name.slice(3)}</span> <span>${d.w}%</span></div><div class="bar"><i style="width:${d.w/27*100}%"></i></div></div><div class="num">${Math.round(d.w*0.6)}</div><div class="num${d.low?' low':''}">${d.m}</div></a>`).join('');
+document.getElementById('jump').innerHTML=BP.map(d=>`<a class="chip" href="#${d.id}">${d.id.toUpperCase()}</a>`).join('');
+document.getElementById('doms').innerHTML=Object.entries(D).map(([id,d])=>`<section class="dom band" style="padding-inline:0" id="${id}"><div class="dom-head"><h2>${d.t}</h2><p>${d.s}</p></div><div class="scroll"><table class="stack"><thead><tr><th>Tín hiệu trong đề</th><th>Chọn</th><th>Bẫy, đừng chọn</th></tr></thead><tbody>${d.r.map(r=>`<tr${r[4]?' class="w"':''}><td data-l="Tín hiệu trong đề">${r[0]}${r[4]?'<span class="tag">Hay sai</span>':''} <span class="task">${r[3]}</span></td><td data-l="Chọn">${r[1]}</td><td data-l="Bẫy, đừng chọn">${r[2]}</td></tr>`).join('')}</tbody></table></div></section>`).join('');
+document.getElementById('nums').innerHTML=NUMS.map(n=>`<div><strong>${esc(n[0])}</strong><span>${esc(n[1])}</span></div>`).join('');
+const q=document.getElementById('q'),wk=document.getElementById('weakOnly'),none=document.getElementById('none');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d');
+const apply=()=>{
+  const term=norm(q.value.trim()),weak=wk.getAttribute('aria-pressed')==='true';let total=0;
+  document.querySelectorAll('.dom').forEach(sec=>{let n=0;sec.querySelectorAll('tbody tr').forEach(tr=>{const ok=(!weak||tr.classList.contains('w'))&&(!term||norm(tr.textContent).includes(term));tr.hidden=!ok;if(ok)n++});sec.hidden=n===0;total+=n});
+  none.hidden=total>0;
+};
+q.addEventListener('input',apply);
+wk.addEventListener('click',()=>{wk.setAttribute('aria-pressed',wk.getAttribute('aria-pressed')==='true'?'false':'true');apply()});
+}
+</script>
