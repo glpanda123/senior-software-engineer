@@ -342,3 +342,9 @@ Mỗi lần scan job, thêm job mới vào mục ngày tương ứng. Trạng th
 | Vị trí | Công ty | Địa điểm / ghi chú | Nguồn | Status |
 | --- | --- | --- | --- | --- |
 | Staff Software Engineer (AI-Native) | Gradion | Hybrid, có Hà Nội (cùng HCM, Đà Nẵng, Bangkok); cấp Staff, cao hơn Senior; AI-native; tin tương tự trên JobOKO hết hạn 28/11 nhưng trang Lever có thể vẫn mở, chưa kiểm tra | [lever](https://jobs.lever.co/gradion/ba203721-e15f-4e52-9305-e3a78611c26b) | saved |
+
+## 2026-12-04
+
+| Vị trí | Công ty | Địa điểm / ghi chú | Nguồn | Status |
+| --- | --- | --- | --- | --- |
+| FullStack Engineer (NodeJS/VueJS/ReactJS) | SilverAI JSC | Hà Nội (Cầu Giấy), làm việc linh hoạt; đăng ~8 giờ trước lúc scan; 3+ năm NodeJS + 3+ năm React/Vue, biết GCP; công ty sản phẩm AI chỉnh sửa ảnh, 1–50 người; tiêu đề không ghi Senior; chưa kiểm tra lương | [itviec](https://itviec.com/it-jobs/fullstack-engineer-nodejs-vuejs-reactjs-silverai-jsc-4846) | saved |
