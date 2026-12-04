@@ -510,3 +510,17 @@ https://123job.vn/viec-lam/senior-frontend-developer-english-fluent-PDbovy6Z9R
 https://www.careers-page.com/dikshatek-3/job/L656YY4W
 https://techvibe.talent.vn/job/senior-fullstack-developer-3876
 https://glints.com/vn/opportunities/jobs/e8e22d48-454d-4a07-80b9-fed131fe8281
+https://job-boards.greenhouse.io/worldquant/jobs/4690139006
+https://www.efinancialcareers.co.uk/jobs-Vietnam-Hanoi-Frontend_Developer.id24442565
+https://careers-page.com/hegka-vietnam/job/QYWXVX49
+https://vn.joboko.com/viec-lam-senior-frontend-dev-english-xvi6755251
+https://freehire.me/jobs/senior-front-end-developer-typescript-react-python-isb-vietnam-company-ivc-gaklqzo6
+https://itviec.com/it-jobs/frontend-leader-principal-engineer-reactjs-typescript-nec-vietnam-0131
+https://job-boards.greenhouse.io/grasshopperasia/jobs/5250547008
+https://itviec.com/it-jobs/software-engineer-ui-angular-rxjs-reactjs-grasshopper-asia-4440
+https://itviec.com/it-jobs/frontend-reactjs-developer-lg-cns-viet-nam-0422
+https://careers-beyondsoft.icims.com/jobs/10877/full-stack-developer/job
+https://remotive.com/remote/jobs/software-development/full-stack-developer-4662621
+https://www.efinancialcareers.com/jobs-Vietnam-Ho_Chi_Minh_City-Senior_Full_Stack_Engineer_Nodejs_VueReact__AI_Solutions.id23578648
+https://employmenthero.com/jobs/position/parcel-perform-frontend-engineer-fk75u
+https://vietnamworks.com/front-end-leader-reactjs-nextjs-1840380-jv
