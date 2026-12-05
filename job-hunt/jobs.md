@@ -348,3 +348,10 @@ Mỗi lần scan job, thêm job mới vào mục ngày tương ứng. Trạng th
 | Vị trí | Công ty | Địa điểm / ghi chú | Nguồn | Status |
 | --- | --- | --- | --- | --- |
 | FullStack Engineer (NodeJS/VueJS/ReactJS) | SilverAI JSC | Hà Nội (Cầu Giấy), làm việc linh hoạt; đăng ~8 giờ trước lúc scan; 3+ năm NodeJS + 3+ năm React/Vue, biết GCP; công ty sản phẩm AI chỉnh sửa ảnh, 1–50 người; tiêu đề không ghi Senior; chưa kiểm tra lương | [itviec](https://itviec.com/it-jobs/fullstack-engineer-nodejs-vuejs-reactjs-silverai-jsc-4846) | saved |
+
+## 2026-12-05
+
+| Vị trí | Công ty | Địa điểm / ghi chú | Nguồn | Status |
+| --- | --- | --- | --- | --- |
+| Senior/Lead Software Engineer (AI Adoption) | Gradion | Hybrid (HCM, Đà Nẵng); ứng viên ở Hà Nội được làm remote; vị trí khác với tin Staff (02/12) và Lead/Senior Fullstack; tin cùng tên trên JobOKO hạn 21/12; chưa mở được trang Lever để xác nhận | [lever](https://jobs.lever.co/gradion/2a76b2e9-720b-4a56-a20d-1c5d241f7ec0) | saved |
+| Senior Software Engineer (AI Industry) | Hyphen Connect | Việt Nam, chưa rõ thành phố; 5 ngày/tuần, 1 ngày remote; backend/API bằng JavaScript/TypeScript, tích hợp OpenAI/OpenRouter, nền tảng AI SaaS; chưa xác nhận còn tuyển | [greenhouse](https://job-boards.greenhouse.io/hyphenconnect/jobs/4924651007) | saved |
