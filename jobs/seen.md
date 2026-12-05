@@ -524,3 +524,8 @@ https://remotive.com/remote/jobs/software-development/full-stack-developer-46626
 https://www.efinancialcareers.com/jobs-Vietnam-Ho_Chi_Minh_City-Senior_Full_Stack_Engineer_Nodejs_VueReact__AI_Solutions.id23578648
 https://employmenthero.com/jobs/position/parcel-perform-frontend-engineer-fk75u
 https://vietnamworks.com/front-end-leader-reactjs-nextjs-1840380-jv
+https://itviec.com/it-jobs/senior-front-end-developer-react-sstech-4909
+https://cmcglobal.com.vn/career/full-stack-developer-react-native-node-js/
+https://itviec.com/it-jobs/react-frontend-software-developer-polaris-edge-pte-ltd-5932
+https://www.monster.com.vn/job/senior-fullstack-developer-nodejs-fetch-technology-vietnam-hanoi-53001023
+https://www.monster.com.vn/job/senior-frontend-developer-react-offer-up-1-800-usd-net-fetch-technology-vietnam-hanoi-35897491
