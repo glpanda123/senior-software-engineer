@@ -355,3 +355,10 @@ Mỗi lần scan job, thêm job mới vào mục ngày tương ứng. Trạng th
 | --- | --- | --- | --- | --- |
 | Senior/Lead Software Engineer (AI Adoption) | Gradion | Hybrid (HCM, Đà Nẵng); ứng viên ở Hà Nội được làm remote; vị trí khác với tin Staff (02/12) và Lead/Senior Fullstack; tin cùng tên trên JobOKO hạn 21/12; chưa mở được trang Lever để xác nhận | [lever](https://jobs.lever.co/gradion/2a76b2e9-720b-4a56-a20d-1c5d241f7ec0) | saved |
 | Senior Software Engineer (AI Industry) | Hyphen Connect | Việt Nam, chưa rõ thành phố; 5 ngày/tuần, 1 ngày remote; backend/API bằng JavaScript/TypeScript, tích hợp OpenAI/OpenRouter, nền tảng AI SaaS; chưa xác nhận còn tuyển | [greenhouse](https://job-boards.greenhouse.io/hyphenconnect/jobs/4924651007) | saved |
+
+## 2026-12-06
+
+| Vị trí | Công ty | Địa điểm / ghi chú | Nguồn | Status |
+| --- | --- | --- | --- | --- |
+| Senior Fullstack (NodeJS, ReactJS) – Fully Remote | Dikshatek | Remote toàn thời gian (theo tiêu đề tin); fullstack NodeJS + ReactJS; công ty dạng outsourcing/staffing; chưa rõ ngày đăng, chưa xác nhận còn tuyển | [hirebase](https://www.hirebase.org/company/dikshatek/jobs/senior-fullstack-nodejs-reactjs-fully-remote-f36a579a) | saved |
+| Senior NodeJS (Hanoi base) | Dikshatek | Hà Nội; thiên backend: 4+ năm NodeJS/ExpressJS, TypeScript hoặc OOP; chưa rõ ngày đăng, chưa xác nhận còn tuyển | [careers-page](https://careers-page.com/dikshatek-3/job/QXW6XW5Y) | saved |
