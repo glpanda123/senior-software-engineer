@@ -529,3 +529,10 @@ https://cmcglobal.com.vn/career/full-stack-developer-react-native-node-js/
 https://itviec.com/it-jobs/react-frontend-software-developer-polaris-edge-pte-ltd-5932
 https://www.monster.com.vn/job/senior-fullstack-developer-nodejs-fetch-technology-vietnam-hanoi-53001023
 https://www.monster.com.vn/job/senior-frontend-developer-react-offer-up-1-800-usd-net-fetch-technology-vietnam-hanoi-35897491
+https://itviec.com/it-jobs/senior-frontend-developer-reactjs-vpbank-3253
+https://vpbanks.com.vn/jobs/chuy%C3%AAn-gia-ph%C3%A1t-tri%E1%BB%83n-%E1%BB%A9ng-d%E1%BB%A5ng-frontend-(technical-lead-frontend)
+https://itviec.com/it-jobs/middle-senior-front-end-developer-viet-nam-silicon-0540
+https://itviec.com/it-jobs/principal-lead-front-end-developer-reactjs-vietnam-silicon-3853
+https://itviec.com/it-jobs/technical-lead-nextjs-typescript-agile-scrum-js-cong-ty-tnhh-ignisoft-4624
+https://jobsgo.vn/viec-lam/fullstack-developer-senior-lead-ta180-29210723851.html
+https://tuyendung.vpbank.com.vn/job/senior-fullstack-developer-ta172.35ab74bc.html
