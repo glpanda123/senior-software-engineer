@@ -536,3 +536,13 @@ https://itviec.com/it-jobs/principal-lead-front-end-developer-reactjs-vietnam-si
 https://itviec.com/it-jobs/technical-lead-nextjs-typescript-agile-scrum-js-cong-ty-tnhh-ignisoft-4624
 https://jobsgo.vn/viec-lam/fullstack-developer-senior-lead-ta180-29210723851.html
 https://tuyendung.vpbank.com.vn/job/senior-fullstack-developer-ta172.35ab74bc.html
+https://itviec.com/it-jobs/reactjs-senior-front-end-developer-annam-software-company-0825
+https://itviec.com/viec-lam-it/reactjs-senior-front-end-developer-annam-software-company-0825
+https://wellfound.com/jobs/437239-frontend-engineer-middle-senior
+https://arc.dev/remote-jobs/j/kake-senior-full-stack-engineer-node-react-remote-plre8kusuu
+https://job-boards.greenhouse.io/hyphenconnect/jobs/4934726007
+https://itviec.com/it-jobs/senior-front-end-developer-nextjs-reactjs-cubicstack-solutions-2822
+https://topdev.vn/viec-lam/senior-full-stack-developer-netpower-as-2096140
+https://topdev.vn/viec-lam/senior-full-stack-developer-netpower-as-2091191
+https://www.vietnamworks.com/seniorlead-nodejs-backend-developer-1985770-jv
+https://careers-page.com/dikshatek-3/job/QXW6XW5Y
