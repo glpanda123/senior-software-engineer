@@ -546,3 +546,15 @@ https://topdev.vn/viec-lam/senior-full-stack-developer-netpower-as-2096140
 https://topdev.vn/viec-lam/senior-full-stack-developer-netpower-as-2091191
 https://www.vietnamworks.com/seniorlead-nodejs-backend-developer-1985770-jv
 https://careers-page.com/dikshatek-3/job/QXW6XW5Y
+https://wellfound.com/jobs/2385253-senior-full-stack-engineer-next-js-node-js-typescript
+https://wellfound.com/jobs/3119586-senior-full-stack-developer-remote
+https://topdev.vn/viec-lam/tech-lead-react-node-js-code-engine-studio-2090978
+https://topdev.vn/viec-lam/tech-lead-react-node-js-code-engine-studio-2093585
+https://itviec.com/it-jobs/senior-ai-native-engineer-react-next-js-flutter-datvietvac-3240
+https://itviec.com/viec-lam-it/senior-ai-native-engineer-react-next-js-flutter-datvietvac-3240
+https://itviec.com/it-jobs/senior-frontend-developer-vnggames-1047
+https://itviec.com/it-jobs/senior-frontend-developer-reactjs-hsc-4530
+https://apply.workable.com/momos/jobs/view/80B4D1E47F.md
+https://jobsgo.vn/viec-lam/senior-full-stack-engineer-27424148400.html
+https://topdev.vn/viec-lam/senior-frontend-developer-kaira-vietnam-company-limited-2059782
+https://itviec.com/viec-lam-it/fullstack-dev-nodejs-reactjs-t9012-cmc-global-3835
