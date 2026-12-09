@@ -558,3 +558,5 @@ https://apply.workable.com/momos/jobs/view/80B4D1E47F.md
 https://jobsgo.vn/viec-lam/senior-full-stack-engineer-27424148400.html
 https://topdev.vn/viec-lam/senior-frontend-developer-kaira-vietnam-company-limited-2059782
 https://itviec.com/viec-lam-it/fullstack-dev-nodejs-reactjs-t9012-cmc-global-3835
+https://vn.linkedin.com/jobs/view/remote-senior-full-stack-developer-nodejs-reactjs-at-jitera-3575397058
+https://wellfound.com/jobs/3008253-senior-fullstack-developer-sd-apac
