@@ -1,5 +1,7 @@
 # CCAF study (Claude Certified Architect – Foundations, CCAR-F)
 
+> **Result: PASSED on Wed 09/12/2026, scaled score 845/1000 (pass 720).** Added to the CV under Certifications.
+
 > Next: **Professional (CCAR-P) on Thu 31/12/2026**, studied 10/12–30/12 after Foundations. Plan to be written from its official exam guide.
 
 Exam: **Wed 09/12/2026 at a Pearson VUE test center** (online bookings for 06/12 and 31/12 were cancelled by Pearson on 30/11; re-booked 01/12). Bring a valid government photo ID whose name matches the registration exactly. 60 items (single- and multiple-response), 120 minutes, 4 scenarios drawn from a bank of 6, pass at 720 on a 100–1,000 scale. Source: the official Exam Guide v1.1 (Nov 2026), downloaded from the Partner Academy (not committed; keep the PDF locally).
@@ -47,7 +49,7 @@ Weekday ~2 h, weekend ~4 h.
 | Sun 06/12 | Weak areas from mock 2 |
 | Mon 07/12 | Light review of the practice log; check test-center route, ID, arrival time |
 | Tue 08/12 | Rest / very light review, sleep early |
-| **Wed 09/12** | **CCAF exam (test center)** |
+| **Wed 09/12** | **CCAF exam (test center): passed, 845/1000** |
 | Thu 10/12 – Wed 30/12 | Professional (CCAR-P) study |
 | **Thu 31/12** | **CCAR-P exam (test center)** |
 

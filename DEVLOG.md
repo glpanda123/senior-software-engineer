@@ -270,6 +270,13 @@ Mỗi ngày: làm được gì, chỗ sai / agent làm hỏng và bài học, t�
 - Mai (T2 30/11): đề thử 1, 60 câu / 4 scenario / 120 phút.
 - Tự chấm:
 
+## Ngày 59 — T4 09/12/2026 · Giai đoạn C, CCAF
+
+- **Thi CCAF tại test center: ĐỖ, 845/1000** (đỗ từ 720).
+- Đã thêm "Anthropic: Claude Certified Architect – Foundations, Dec 2026 (scored 845/1000)" vào mục Certifications của CV.
+- Tiếp theo: CCAR-P (T5 31/12). Lên kế hoạch ôn khi có exam guide Professional.
+- Tự chấm:
+
 ## Điều chỉnh plan — 17/10
 - DSA tạm hoãn.
 - Nộp CV + chỉnh CV/LinkedIn dời sang tuần 4 (từ 04/11). Scan job vẫn chạy hằng ngày.
