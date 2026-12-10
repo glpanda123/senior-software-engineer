@@ -560,3 +560,7 @@ https://topdev.vn/viec-lam/senior-frontend-developer-kaira-vietnam-company-limit
 https://itviec.com/viec-lam-it/fullstack-dev-nodejs-reactjs-t9012-cmc-global-3835
 https://vn.linkedin.com/jobs/view/remote-senior-full-stack-developer-nodejs-reactjs-at-jitera-3575397058
 https://wellfound.com/jobs/3008253-senior-fullstack-developer-sd-apac
+https://jobs.lever.co/Clearer/2b42c4af-c3c3-49f0-b48b-70061acf1a65
+https://freehire.me/jobs/senior-software-engineer-reactjs-nodejs-php-python-cong-ty-clearer-io-ufnb7egz
+https://jobs.lever.co/Clearer/8be46f2d-7769-4f93-92ab-60bc755e350f
+https://jobs.lever.co/Clearer/866042ea-38d2-4bf2-86a4-c2756bc3e2b5
