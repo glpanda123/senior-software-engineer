@@ -564,3 +564,4 @@ https://jobs.lever.co/Clearer/2b42c4af-c3c3-49f0-b48b-70061acf1a65
 https://freehire.me/jobs/senior-software-engineer-reactjs-nodejs-php-python-cong-ty-clearer-io-ufnb7egz
 https://jobs.lever.co/Clearer/8be46f2d-7769-4f93-92ab-60bc755e350f
 https://jobs.lever.co/Clearer/866042ea-38d2-4bf2-86a4-c2756bc3e2b5
+https://www.monster.com.vn/job/full-stack-developer-zen8labs-hanoi-36066568
