@@ -42,9 +42,21 @@ Familiarity: Extends = 1.3, 1.4, 2.2, 2.3, 3.1, 3.8 (retry), 5.4, 7.2, and D6 (f
 
 Recurring rule: prefer the **deterministic, mechanism-level control** that removes the failure, sized to the stated constraint, and state its cost.
 
+## Resources (checked 11/12)
+
+| Source | Blueprint | What it has | How I use it |
+| --- | --- | --- | --- |
+| Official exam guide v1.1 | **v1.1** (exams from 7/12) | 39 objectives, 3 sample items | The authority. When a site disagrees, the guide wins. |
+| certprep.practica.asia/vi/ccar-p | **v1.1** | 39 principles (Kiến thức, by domain, VI/EN), 138 practice items, 12 sample items, 70-item mock, cheatsheet | **Primary.** Read the domain's principles after the lesson, then drill that domain. Full mocks. |
+| claudearchitectguide.com/ccar-p | **Old v1.0** (63 items, 38 objectives, D6 = 14%) | 200 items, 63-item mock, drills per domain, flashcards, mistakes deck | **Extra drills only**, D1–D5 and D7. Skip most D6 items (old weight 14% vs 7% now). Its objectives miss several v1.1 topics, and its mock score is not a readiness signal. |
+
+Not covered by the old site (learn from the guide + certprep): deployment surface and agent runtime (1.6), reasoning effort and context lifecycle (2.6), prompt injection surface (5.2), idempotency and reliability controls (3.8), LLM-as-judge bias and trials per case (4.3–4.4), model migration (4.7), plugins and managed settings, permission modes (7.1–7.2).
+
 ## Schedule (11/12 → 31/12)
 
 Weekday ~2 h, weekend ~4 h, one main goal per day. Theory in Vietnamese with English terms; practice items in English, exam style.
+
+Each study day: (1) lesson with a worked example in chat, (2) the domain's principles on certprep, (3) certprep drill for those objectives, (4) on weekends, extra drill on claudearchitectguide, (5) every miss goes to the practice log with the control or constraint I overlooked.
 
 | Day | Goal |
 | --- | --- |
@@ -58,10 +70,10 @@ Weekday ~2 h, weekend ~4 h, one main goal per day. Theory in Vietnamese with Eng
 | Fri 18/12 | D4 part 2: 4.4 experiment design, 4.5 root cause from traces, 4.6 cost/latency, 4.7 migration + practice |
 | Sat 19/12 (4 h) | D5: guardrails, prompt injection, risk ranking, HITL, compliance controls, bias + practice |
 | Sun 20/12 (4 h) | D6 + D7 + practice; first pass over all 39 objectives done |
-| Mon 21/12 | **Mock 1** (70 items, 120 min) |
+| Mon 21/12 | **Mock 1**: certprep 70-item mock, 120 min, exam conditions |
 | Tue 22/12 | Review mock 1 |
 | Wed 23/12 – Fri 25/12 | Weakest objectives from mock 1 (one domain per day) |
-| Sat 26/12 (4 h) | **Mock 2** + review |
+| Sat 26/12 (4 h) | **Mock 2** + review: claudearchitectguide 63-item mock (fresh questions; score is only indicative) or a mock I write on the v1.1 blueprint |
 | Sun 27/12 | Weak areas from mock 2 |
 | Mon 28/12 | Mixed drill on artifacts (logs, configs, ADRs, eval results) |
 | Tue 29/12 | Cheat sheet pass, light review |
