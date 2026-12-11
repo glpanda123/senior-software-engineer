@@ -47,8 +47,8 @@ Recurring rule: prefer the **deterministic, mechanism-level control** that remov
 | Source | Blueprint | What it has | How I use it |
 | --- | --- | --- | --- |
 | Official exam guide v1.1 | **v1.1** (exams from 7/12) | 39 objectives, 3 sample items | The authority. When a site disagrees, the guide wins. |
-| certprep.practica.asia/vi/ccar-p | **v1.1** | 39 principles (Kiến thức, by domain, VI/EN), 138 practice items, 12 sample items, 70-item mock, cheatsheet | **Primary.** Read the domain's principles after the lesson, then drill that domain. Full mocks. |
-| claudearchitectguide.com/ccar-p | **Old v1.0** (63 items, 38 objectives, D6 = 14%) | 200 items, 63-item mock, drills per domain, flashcards, mistakes deck | **Extra drills only**, D1–D5 and D7. Skip most D6 items (old weight 14% vs 7% now). Its objectives miss several v1.1 topics, and its mock score is not a readiness signal. |
+| certprep.practica.asia/vi/ccar-p | **v1.1** | 39 principles (Kiến thức, by domain, VI/EN), 138 practice items, 12 sample items, 70-item mock, cheatsheet | **Primary site**, together with Claude's lessons and drills written on v1.1. Read the domain's principles after the lesson, then drill that domain. Full mocks. |
+| claudearchitectguide.com/ccar-p | **Old v1.0** (63 items, 38 objectives, D6 = 14%) | 200 items, 63-item mock, drills per domain | **Reserve only (decided 11/12).** Not in the daily flow. Use only after mock 1 if a weak domain runs out of certprep items, and only for objectives that still exist in v1.1. |
 
 Not covered by the old site (learn from the guide + certprep): deployment surface and agent runtime (1.6), reasoning effort and context lifecycle (2.6), prompt injection surface (5.2), idempotency and reliability controls (3.8), LLM-as-judge bias and trials per case (4.3–4.4), model migration (4.7), plugins and managed settings, permission modes (7.1–7.2).
 
@@ -56,7 +56,7 @@ Not covered by the old site (learn from the guide + certprep): deployment surfac
 
 Weekday ~2 h, weekend ~4 h, one main goal per day. Theory in Vietnamese with English terms; practice items in English, exam style.
 
-Each study day: (1) lesson with a worked example in chat, (2) the domain's principles on certprep, (3) certprep drill for those objectives, (4) on weekends, extra drill on claudearchitectguide, (5) every miss goes to the practice log with the control or constraint I overlooked.
+Each study day: (1) lesson with a worked example in chat, (2) the domain's principles on certprep, (3) certprep drill plus Claude's v1.1 drill for those objectives, (4) every miss goes to the practice log with the control or constraint I overlooked.
 
 | Day | Goal |
 | --- | --- |
@@ -73,7 +73,7 @@ Each study day: (1) lesson with a worked example in chat, (2) the domain's princ
 | Mon 21/12 | **Mock 1**: certprep 70-item mock, 120 min, exam conditions |
 | Tue 22/12 | Review mock 1 |
 | Wed 23/12 – Fri 25/12 | Weakest objectives from mock 1 (one domain per day) |
-| Sat 26/12 (4 h) | **Mock 2** + review: claudearchitectguide 63-item mock (fresh questions; score is only indicative) or a mock I write on the v1.1 blueprint |
+| Sat 26/12 (4 h) | **Mock 2** + review: a 70-item mock written by Claude on the v1.1 blueprint |
 | Sun 27/12 | Weak areas from mock 2 |
 | Mon 28/12 | Mixed drill on artifacts (logs, configs, ADRs, eval results) |
 | Tue 29/12 | Cheat sheet pass, light review |
