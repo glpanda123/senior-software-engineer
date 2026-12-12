@@ -565,3 +565,15 @@ https://freehire.me/jobs/senior-software-engineer-reactjs-nodejs-php-python-cong
 https://jobs.lever.co/Clearer/8be46f2d-7769-4f93-92ab-60bc755e350f
 https://jobs.lever.co/Clearer/866042ea-38d2-4bf2-86a4-c2756bc3e2b5
 https://www.monster.com.vn/job/full-stack-developer-zen8labs-hanoi-36066568
+https://vieclam.tuoitre.vn/en/search-job/frontend-techlead.35C2B40E.html
+https://itviec.com/it-jobs/senior-leader-front-end-engineer-vietnam-silicon-4503
+https://itviec.com/viec-lam-it/senior-leader-front-end-engineer-vietnam-silicon-4503
+https://itviec.com/viec-lam-it/senior-fullstack-developer-nodejs-reactjs-amanotes-3737
+https://itviec.com/viec-lam-it/senior-fullstack-nodejs-reactjs-backend-heavy-gigarion-technology-2249
+https://topdev.vn/viec-lam/senior-fullstack-nodejs-reactjs-gigarion-technology-2035075
+https://careers-page.com/hegka-vietnam/job/L8W44YXR
+https://seedtable.com/jobs/66363
+https://www.hirebase.org/company/dikshatek/jobs/senior-fullstack-cfdc0881
+https://vieclam.tuoitre.vn/en/search-job/frontend-leader.35C34D40.html
+https://vietnamworks.com/senior-randd-frontend-engineer-1848752-jv
+https://vietnamworks.com/senior-software-developer-(frontend)-1816050-jv
