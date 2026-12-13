@@ -577,3 +577,15 @@ https://www.hirebase.org/company/dikshatek/jobs/senior-fullstack-cfdc0881
 https://vieclam.tuoitre.vn/en/search-job/frontend-leader.35C34D40.html
 https://vietnamworks.com/senior-randd-frontend-engineer-1848752-jv
 https://vietnamworks.com/senior-software-developer-(frontend)-1816050-jv
+https://itviec.com/it-jobs/techlead-nodejs-reactjs-softflex-llc-co-ltd-5309
+https://itviec.com/viec-lam-it/techlead-nodejs-reactjs-softflex-llc-co-ltd-5309
+https://vietnamworks.com/technical-leader-nodejs-reactjs-1815014-jv
+https://jobsgo.vn/viec-lam/techlead-nodejs-reactjs-27689889430.html
+https://itviec.com/it-jobs/technical-leader-php-reactjs-softflex-llc-co-ltd-2225
+https://itviec.com/viec-lam-it/remote-senior-fullstack-engineer-go-react-fram-2154
+https://www.thoughtworks.com/careers/jobs/661c5ab0-3c75-4f42-9038-dec31a92a6f0
+https://www.shecodes.io/jobs/senior-software-engineer-infina-9cb167
+https://itviec.com/viec-lam-it/senior-front-end-web-developer-aviron-5955
+https://itviec.com/viec-lam-it/ai-powered-frontend-developer-research-specialist-arch-partnership-limited-4907
+https://vn.joboko.com/viec-lam-senior-frontend-engineer-reactjs-typescript-english-xvi5126957
+https://topdev.vn/viec-lam/junior-middle-full-stack-developer-cong-ty-co-phan-udata-2092651
