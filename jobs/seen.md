@@ -589,3 +589,16 @@ https://itviec.com/viec-lam-it/senior-front-end-web-developer-aviron-5955
 https://itviec.com/viec-lam-it/ai-powered-frontend-developer-research-specialist-arch-partnership-limited-4907
 https://vn.joboko.com/viec-lam-senior-frontend-engineer-reactjs-typescript-english-xvi5126957
 https://topdev.vn/viec-lam/junior-middle-full-stack-developer-cong-ty-co-phan-udata-2092651
+https://itviec.com/it-jobs/senior-nodejs-developer-open-web-technology-2936
+https://itviec.com/viec-lam-it/senior-nodejs-developer-open-web-technology-2936
+https://topdev.vn/viec-lam/senior-frontend-engineer-next-js-react-cong-ty-cp-duoc-pham-pharmacity-2066149
+https://builtin.com/job/fullstack-developer-nodejs-reactjs-middle-senior-level/6823126
+https://vn.linkedin.com/jobs/view/senior-full-stack-engineer-python-reactjs-at-hectre-orchard-management-software-3498354377
+https://freehire.me/jobs/full-stack-developer-python-reactjs-dikshatek-t6pmiwlv
+https://itviec.com/it-jobs/frontend-developer-reactjs-nextjs-cong-ty-co-phan-bkplus-software-4926
+https://topdev.vn/viec-lam/senior-front-end-developer-typescript-nextjs-english-odk-media-2032018
+https://topdev.vn/viec-lam/fullstack-javascript-developer-cyberlogitec-vietnam-co-ltd-2032736
+https://topdev.vn/viec-lam/full-stack-developer-bss-group-2067274
+https://123job.vn/viec-lam/senior-fullstack-developer-nestjs-nextjs-2rgP8mNNqG
+https://123job.vn/viec-lam/senior-fullstack-developer-nestjs-nextjs-39JmyMjeDm
+https://topdev.vn/viec-lam/full-stack-nextjs-reactjs-cong-ty-tnhh-friendify-ai-2064106
