@@ -602,3 +602,10 @@ https://topdev.vn/viec-lam/full-stack-developer-bss-group-2067274
 https://123job.vn/viec-lam/senior-fullstack-developer-nestjs-nextjs-2rgP8mNNqG
 https://123job.vn/viec-lam/senior-fullstack-developer-nestjs-nextjs-39JmyMjeDm
 https://topdev.vn/viec-lam/full-stack-nextjs-reactjs-cong-ty-tnhh-friendify-ai-2064106
+https://job-boards.greenhouse.io/navervietnam/jobs/5754605004
+https://itviec.com/it-jobs/frontend-engineer-reactjs-webtoon-naver-vietnam-3039
+https://builtin.com/job/senior-frontend-engineer-reactjs-webtoon/8160314
+https://builtin.com/job/frontend-engineer-reactjs-typescript-hanoi/8766824
+https://job-boards.greenhouse.io/navervietnam/jobs/5620539004
+https://builtin.com/job/senior-frontend-engineer-reactjs-vuejs-whale/6882106
+https://itviec.com/it-jobs/senior-frontend-engineer-react-vue-whale-browser-naver-vietnam-1449
