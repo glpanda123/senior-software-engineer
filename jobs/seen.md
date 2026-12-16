@@ -609,3 +609,4 @@ https://builtin.com/job/frontend-engineer-reactjs-typescript-hanoi/8766824
 https://job-boards.greenhouse.io/navervietnam/jobs/5620539004
 https://builtin.com/job/senior-frontend-engineer-reactjs-vuejs-whale/6882106
 https://itviec.com/it-jobs/senior-frontend-engineer-react-vue-whale-browser-naver-vietnam-1449
+https://itviec.com/it-jobs/senior-frontend-dev-reactjs-typescript-up-to-3000-codehq-1013
