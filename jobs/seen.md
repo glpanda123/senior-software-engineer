@@ -694,3 +694,12 @@ https://overseasvietnamese.com/jobs/recYAgfItbjnqQCxC
 https://hw.glich.co/jobboard/jobs/fullstack-software-engineer-javascript-english-fe-focus-at-gradion-49gzcm
 https://vietnamdevs.com/jobs/895652301660427/senior-full-stack-engineer-nodejs-vuereact
 https://github.com/awesome-jobs/vietnam/issues/4632
+https://job-boards.greenhouse.io/navervietnam/jobs/5834257004
+https://vietnamworks.com/frontend-lead-1853321-jv
+https://itviec.com/it-jobs/lead-frontend-developer-javascript-typescript-reactjs-vnggames-2012
+https://glints.com/vn/opportunities/jobs/senior-fullstack-developer-next-js-nestjs/bcaaa5b0-7142-457a-95e0-5663e0750d83
+https://misujob.com/jobs-public/senior-full-stack-developer-next-js-nestjs-c-u-gi-y-h-n-i-vietnam-791365
+https://startup.jobs/senior-to-lead-fullstack-engineer-gradion-8046259
+https://jobs.y-axis.com/jobs/senior-software-developer-front-end-strong-reactjs-next-js-smartdev-4848
+https://kwise.io/hcmbvsrfrontend
+https://dtalent.dev/jobs/job-details/524-FrontEnd-Developer-_-Remote
