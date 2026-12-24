@@ -736,3 +736,8 @@ https://topdev.vn/viec-lam/senior-front-end-developer-cong-ty-tnhh-byteup-techno
 https://topdev.vn/detail-jobs/front-end-developer-reactjs-hanoi-danang-vietnam-pentalog-2031462
 https://topdev.vn/viec-lam/senior-frontend-developer-vietnam-silicon-2066679
 https://topdev.vn/viec-lam/senior-frontend-software-engineer-reactjs-vuejs-typescript-up-to-3000-usd-sungrove-tech-vietnam-2032615
+https://vn.joboko.com/viec-lam-full-stack-developer-reactjs-nodejs-xvi6852136
+https://vn.joboko.com/viec-lam-senior-react-js-xvi6671677
+https://vn.joboko.com/viec-lam-senior-fullstack-engineer-xvi6591748
+https://vieclam.usth.edu.vn/fullstack-developer-nodejs-reactjs-good-eng-jxi6658377
+https://vn.linkedin.com/in/phamphuonghaiti
