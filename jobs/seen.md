@@ -741,3 +741,10 @@ https://vn.joboko.com/viec-lam-senior-react-js-xvi6671677
 https://vn.joboko.com/viec-lam-senior-fullstack-engineer-xvi6591748
 https://vieclam.usth.edu.vn/fullstack-developer-nodejs-reactjs-good-eng-jxi6658377
 https://vn.linkedin.com/in/phamphuonghaiti
+https://www.vietnamworks.com/sign-on-bonus-frontend-technical-lead-reactnextjs-supply-chain-management-system-1987282-jv
+https://vietnamworks.com/senior-frontend-developer-reactjs-for-e-commerce-website-1858645-jv
+https://www.vietnamworks.com/senior-full-stack-developer--1988002-jv
+https://timviec.com.vn/senior-frontend-developer-reactjs-6832.html
+https://123job.vn/viec-lam/senior-middle-front-end-reactjs-developer-lroWj1Q1r4
+https://vn.linkedin.com/in/khanhsly22
+https://nhansu.vn/senior-fullstack-node-js-react-js-213925.html
