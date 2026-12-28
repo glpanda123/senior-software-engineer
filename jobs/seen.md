@@ -799,3 +799,8 @@ https://vulcanlabs.co/careers/senior-frontend-engineer
 https://www.getclera.com/jobs/smartdev/senior-full-stack-developer-next-js-nestjs
 https://tuyendung.vti.com.vn/en-US/Career/JobDetail/2689
 https://tuyendung.vti.com.vn/en-US/Career/JobDetail/2755
+https://123job.vn/viec-lam/senior-full-stack-developer-javascript-playwright-j9KQZ50wqA
+https://itviec.com/viec-lam-it/senior-full-stack-developer-javascript-playwright-8seneca-3353
+https://itviec.com/it-jobs/senior-full-stack-developer-javascript-playwright-8seneca-3353
+https://seedtable.com/jobs/71994
+https://timviec365.vn/senior-fullstack-developer-p2060779.html
