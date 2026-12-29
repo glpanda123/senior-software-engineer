@@ -804,3 +804,13 @@ https://itviec.com/viec-lam-it/senior-full-stack-developer-javascript-playwright
 https://itviec.com/it-jobs/senior-full-stack-developer-javascript-playwright-8seneca-3353
 https://seedtable.com/jobs/71994
 https://timviec365.vn/senior-fullstack-developer-p2060779.html
+https://careers-page.com/findicia/job/QXW648WY
+https://careers-page.com/dikshatek-3/job/L6YX9575
+https://itviec.com/it-jobs/senior-nestjs-developer-backend-sstech-1628
+https://itviec.com/it-jobs/senior-backend-developer-ptdev-construct-x-global-5504
+https://topdev.vn/viec-lam/frontend-developer-reactjs-nextjs-cong-ty-tnhh-vodaplay-viet-nam-2035856
+https://startup.jobs/senior-lead-fullstack-engineer-nodejs-reactjs-vuejs-gradion-8056657
+https://jobera.com/job/gradion-senior-lead-fullstack-engineer-node-js-vue-js-01059a4a/
+https://builtin.com/job/full-stack-engineer-hybrid-ho-chi-minh-city-vietnam/7358632
+https://topdev.vn/detail-jobs/full-stack-developer-bss-group-2063689
+https://www.thoughtworks.com/zh-cn/careers/jobs/7253721
