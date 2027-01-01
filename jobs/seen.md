@@ -847,3 +847,16 @@ https://jaabz.com/jobs/176028-reactjs-senior-developer
 https://tp.onlinejobs.ph/jobseekers/job/Senior-Nextjs-Nestjs-Developer-Remote-Overseas-1340974
 https://www.designveloper.com/careers/fullstack-developer/
 https://forum.uit.edu.vn/node/570516#post570516
+https://123job.vn/viec-lam/senior-full-stack-developer-react-power-platform-ai-JDaj5KOl9G
+https://topdev.vn/viec-lam/senior-frontend-developer-cong-ty-tnhh-tni-king-coffee-2047081
+https://topdev.vn/detail-jobs/senior-frontend-developer-cong-ty-tnhh-tni-king-coffee-2047081
+https://jobgether.com/offer/69a6e2817f0cfae7f127c107-senior-frontend-developer
+https://123job.vn/viec-lam/senior-netreact-full-stack-developer-remote-29GgOopp9E
+https://123job.vn/viec-lam/junior-fullstack-developer-typescript-nodejs-api-dr8ZGgmoD4
+https://itviec.com/it-jobs/junior-fullstask-developer-nestjs-nextjs-typescript-cong-ty-co-phan-noi-that-va-xay-dung-sao-moc-vuong-4254
+https://itviec.com/it-jobs/senior-leader-frontend-developer-vuejs-reactjs-ahasoft-1729
+https://itviec.com/it-jobs/senior-frontend-developer-vuejs-reactjs-angular-ahasoft-3923
+https://www.btaskee.com/en/careers/senior-front-end-developer/
+https://careers-page.com/dikshatek-3/job/QX8X5R3R
+https://vn.joboko.com/viec-lam-senior-fullstack-developer-xvi6561750
+https://123job.vn/viec-lam/fullstack-developer-nodejs-reactjs-JD60Y1VMrn
