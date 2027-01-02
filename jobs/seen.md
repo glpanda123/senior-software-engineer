@@ -860,3 +860,8 @@ https://www.btaskee.com/en/careers/senior-front-end-developer/
 https://careers-page.com/dikshatek-3/job/QX8X5R3R
 https://vn.joboko.com/viec-lam-senior-fullstack-developer-xvi6561750
 https://123job.vn/viec-lam/fullstack-developer-nodejs-reactjs-JD60Y1VMrn
+https://www.makini.io/careers/senior-engineer-node-js
+https://makini.io/careers/senior-engineer-node-js
+https://talent.i2bf.com/companies/makini/jobs/23234386-senior-engineer-node-js
+https://freehire.me/jobs/senior-nodejs-developer-people-profilers-vietnam-omlsv6fe
+https://tuyendung.vti.com.vn/en-US/Career/JobDetail/2038
